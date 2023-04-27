@@ -1,7 +1,7 @@
 * Models
-  * Index
-  * Template
-  * LLaMa
-    * Vicuna
-    * Alpaca
-    * Alpacino
+  * [Index](https://github.com/Nixellion/awesome-llm/wiki/Models-Index)
+  * [Template](https://github.com/Nixellion/awesome-llm/wiki/Model-Template)
+  * [LLaMa]()
+    * [Vicuna]()
+    * [Alpaca]()
+    * [Alpacino]()
