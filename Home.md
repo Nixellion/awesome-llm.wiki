@@ -20,4 +20,9 @@ And so far it does a great job of it with Gradio based UI, support for all sorts
 
 Currently it's prompting is not yet optimized for [Instruct models](https://github.com/Nixellion/awesome-llm/wiki/Model-Types#instruct-models) like LLaMa, Alpaca, Vicuna, etc. It is able to run them, but you will need to use a workaround of using Memory field extensively to force instruct-format prompting on it.
 
+# Other LLM resources
+
+![](https://imgs.xkcd.com/comics/standards_2x.png)
+- https://github.com/Hannibal046/Awesome-LLM
+
 
