@@ -5,3 +5,7 @@
     * [Vicuna]()
     * [Alpaca]()
     * [Alpacino]()
+* Prompting
+  * General prompting guides
+* Merging LoRas
+* Quantizing
