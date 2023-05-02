@@ -5,7 +5,7 @@
     * [Vicuna]()
     * [Alpaca]()
     * [Alpacino]()
-    * [Pygmalion]()
+    * [Pygmalion](https://github.com/Nixellion/awesome-llm/wiki/Model-Pygmalion)
 * [Prompting](https://github.com/Nixellion/awesome-llm/wiki/Prompting)
   * General prompting guides
 * Merging LoRas
